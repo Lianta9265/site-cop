@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Репетитор по русскому языку | Гафарова Наталья Николаевна</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --orange: #c23b16;
+            --teal: #17997f;
+            --purple: #482a38;
+            --yellow: #ed950a;
+            --pink: #f66478;
+            --light: #fff9f0;
+            --cream: #fef8e6;
+            --chest-bg: #69405b;
+            --chest-border: #c98020;
+            --dark-bg: #69405b;
+            --text-light: #30dfe6;
+            --text-pink: #ffa1ae;
+            --divider-color: #eeb72b;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: white;
+            line-height: 1.6;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Навигационная панель */
+        .main-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(135deg, var(--dark-bg) 0%, #5a384d 100%);
+            padding: 15px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-bottom: 2px solid var(--chest-border);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .nav-menu {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .nav-item {
+            margin: 0;
+        }
+        
+        .nav-link {
+            display: block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #c98020, #e6a756);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(201, 128, 32, 0.3);
+            text-align: center;
+            min-width: 140px;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            background: var(--text-light);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(48, 223, 230, 0.4);
+        }
+        
+        /* Разделители между секциями */
+        .section-divider {
+            width: 100%;
+            height: 40px;
+            position: relative;
+            overflow: hidden;
+            margin: 40px 0;
+        }
+        
+        .divider-line {
+            position: absolute;
+            width: 120%;
+            height: 8px;
+            background: linear-gradient(90deg, var(--divider-color), #f5c869, var(--divider-color));
+            transform: rotate(30deg) translateX(-10%);
+            border-radius: 4px;
+            box-shadow: 0 0 10px rgba(238, 183, 43, 0.5);
+        }
+        
+        .divider-line:nth-child(2) {
+            transform: rotate(30deg) translateX(-10%) translateY(20px);
+            opacity: 0.7;
+            background: linear-gradient(90deg, var(--divider-color), #e6a93c, var(--divider-color));
+        }
+        
+        .divider-line:nth-child(3) {
+            transform: rotate(30deg) translateX(-10%) translateY(40px);
+            opacity: 0.4;
+            background: linear-gradient(90deg, var(--divider-color), #d9942e, var(--divider-color));
+        }
+        
+        /* Шапка */
+        header {
+            background: linear-gradient(135deg, var(--dark-bg) 0%, #5a384d 100%);
+            color: white;
+            padding: 30px 0;
+            border-bottom: 3px wavy var(--chest-border);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .header-text {
+            flex: 1;
+        }
+        
+        .name {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--text-light);
+            position: relative;
+            display: inline-block;
+            font-weight: bold;
+        }
+        
+        .name::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--text-light), transparent);
+            border-radius: 2px;
+        }
+        
+        .location {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            display: flex;
+            gap: 15px;
+            font-weight: bold;
+        }
+        
+        .location span {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 8px 18px;
+            border-radius: 20px;
+            border: 1px dashed var(--text-light);
+            color: white;
+        }
+        
+        .header-text p {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--text-pink);
+        }
+        
+        .photo-container {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 30px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .profile-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Основной контент */
+        section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--text-light);
+            font-size: 3rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+            font-weight: bold;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: var(--text-light);
+            margin: 10px auto;
+            border-radius: 2px;
+            background-image: linear-gradient(90deg, var(--text-light), var(--text-pink));
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .info-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            transition: transform 0.3s ease;
+            color: white;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .info-card h3 {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        
+        .info-card p {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .highlight {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 2px dashed;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            color: white;
+        }
+        
+        .highlight p {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .stat-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            flex: 1;
+            min-width: 200px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-top: 5px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            color: white;
+        }
+        
+        .stat-value {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: var(--text-light);
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+        }
+        
+        /* Интерактивные элементы */
+        .interactive-section {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 60px 0;
+            border-radius: 30px;
+            border: 2px wavy;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            position: relative;
+        }
+        
+        .buttons-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 0;
+        }
+        
+        .interactive-btn {
+            background-color: var(--chest-border);
+            color: white;
+            border: none;
+            padding: 18px 36px;
+            border-radius: 50px;
+            font-size: 1.65rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+        
+        .interactive-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background-color: var(--text-light);
+        }
+        
+        .interactive-btn.pink {
+            background-color: var(--text-pink);
+        }
+        
+        .interactive-btn.yellow {
+            background-color: var(--chest-border);
+        }
+        
+        .write-review-btn {
+            background-color: var(--text-light);
+            color: var(--dark-bg);
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+            margin: 30px auto 0;
+            display: block;
+        }
+        
+        .write-review-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background-color: var(--text-pink);
+        }
+        
+        /* Сундучки */
+        .chests-container {
+            display: none;
+            margin-top: 30px;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        .chest {
+            background-color: var(--chest-bg);
+            border-radius: 15px;
+            padding: 25px;
+            width: 250px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 3px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+        }
+        
+        .chest::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(90deg, var(--chest-border), #e6a756);
+        }
+        
+        .chest:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        
+        .chest-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .chest-icon img {
+            max-width: 100%;
+            max-height: 100%;
+            filter: drop-shadow(0 0 5px rgba(255,255,255,0.3));
+        }
+        
+        .chest-title {
+            font-weight: bold;
+            color: white;
+            font-size: 1.8rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        
+        .add-chest {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            width: 100%;
+        }
+        
+        /* Отзывы */
+        .reviews-container {
+            display: none;
+            margin-top: 30px;
+            gap: 20px;
+            flex-direction: column;
+        }
+        
+        .review {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            position: relative;
+            color: white;
+        }
+        
+        .review::before {
+            content: '"';
+            font-size: 4rem;
+            color: rgba(255, 255, 255, 0.2);
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            line-height: 1;
+        }
+        
+        .review p {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .review-author {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: var(--text-light);
+            margin-top: 10px;
+            font-size: 1.5rem;
+        }
+        
+        /* Форма заявки */
+        .form-container {
+            display: none;
+            max-width: 500px;
+            margin: 30px auto 0;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 2px dashed;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            color: white;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: white;
+        }
+        
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+            font-size: 1.5rem;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+        
+        .submit-btn {
+            background-color: var(--chest-border);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.65rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            font-weight: bold;
+        }
+        
+        .submit-btn:hover {
+            background-color: var(--text-light);
+        }
+        
+        /* Контакты */
+        .contacts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 18px 30px;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border: 1px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+            color: white;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        
+        .contact-item.telegram {
+            border-left: 5px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+        }
+        
+        .contact-item.whatsapp {
+            border-left: 5px solid;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+        }
+        
+        .contact-link {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        /* Футер */
+        footer {
+            background-color: var(--purple);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+            border-top: 3px wavy;
+            border-image: linear-gradient(45deg, var(--chest-border), #e6a756) 1;
+        }
+        
+        footer p {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        /* Якорь для отзывов */
+        #reviews-anchor {
+            position: absolute;
+            top: -100px;
+        }
+        
+        @media (max-width: 768px) {
+            .name {
+                font-size: 2.5rem;
+            }
+            
+            .location {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .stat-item {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .photo-container {
+                margin: 20px auto 0;
+            }
+            
+            .interactive-btn {
+                font-size: 1.4rem;
+                padding: 15px 25px;
+            }
+            
+            .divider-line {
+                transform: rotate(30deg) translateX(-15%);
+            }
+            
+            .nav-menu {
+                gap: 10px;
+            }
+            
+            .nav-link {
+                padding: 10px 15px;
+                font-size: 1.3rem;
+                min-width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="header-text">
+                    <h1 class="name">Гафарова Наталья Николаевна</h1>
+                    <div class="location">
+                        <span>Красноярск</span>
+                        <span>Самара</span>
+                        <span>Москва</span>
+                    </div>
+                    <p>Репетитор по русскому языку: ЕГЭ, ОГЭ, ВПР</p>
+                </div>
+                <div class="photo-container">
+                    <!-- Временная фото-заглушка -->
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Фото Гафаровой Натальи Николаевны" class="profile-photo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Навигационная панель -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#education" class="nav-link">Образование</a></li>
+                <li class="nav-item"><a href="#methodology" class="nav-link">Методика</a></li>
+                <li class="nav-item"><a href="#exercises" class="nav-link">Мои упражнения</a></li>
+                <li class="nav-item"><a href="#prices" class="nav-link">Услуги и цены</a></li>
+                <li class="nav-item"><a href="#reviews-section" class="nav-link">Отзывы</a></li>
+                <li class="nav-item"><a href="#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Разделитель -->
+    <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-line"></div>
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- Обо мне -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            
+            <div class="info-grid">
+                <div class="info-card" id="education">
+                    <h3>Образование</h3>
+                    <p>ИФиЯК СФУ</p>
+                    <p>Факультет филологии и журналистики</p>
+                </div>
+                
+                <div class="info-card" id="methodology">
+                    <h3>Методика</h3>
+                    <p>Классическая методика в обрамлении новейших онлайн-технологий и авторских приёмов</p>
+                </div>
+            </div>
+            
+            <div class="highlight" id="prices">
+                <p><strong>Только индивидуальные занятия!</strong></p>
+                <p><strong>Стоимость занятия: 2000 руб./час</strong></p>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-value">20+</div>
+                    <div class="stat-label">лет опыта</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">7</div>
+                    <div class="stat-label">лет онлайн</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">89</div>
+                    <div class="stat-label">средний балл ЕГЭ</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Разделитель -->
+    <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-line"></div>
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- Интерактивный раздел -->
+    <section class="interactive-section" id="exercises">
+        <!-- Якорь для отзывов -->
+        <div id="reviews-section"></div>
+        
+        <div class="container">
+            <div class="buttons-container">
+                <button class="interactive-btn" id="chests-btn">
+                    <span>📚</span> Мои сундучки с упражнениями
+                </button>
+                <button class="interactive-btn pink" id="reviews-btn">
+                    <span>⭐</span> Отзывы
+                </button>
+                <button class="interactive-btn yellow" id="application-btn">
+                    <span>✏️</span> Заявка на занятия
+                </button>
+            </div>
+            
+            <!-- Сундучки с упражнениями -->
+            <div class="chests-container" id="chests-container">
+                <a href="#" class="chest" onclick="openChest('orthography')">
+                    <div class="chest-icon">
+                        <img src="https://i.postimg.cc/FztJjk0q/sunducok.png" alt="Сундучок с упражнениями">
+                    </div>
+                    <div class="chest-title">ОРФОГРАФИЯ</div>
+                </a>
+                <a href="#" class="chest" onclick="openChest('punctuation')">
+                    <div class="chest-icon">
+                        <img src="https://i.postimg.cc/FztJjk0q/sunducok.png" alt="Сундучок с упражнениями">
+                    </div>
+                    <div class="chest-title">ПУНКТУАЦИЯ</div>
+                </a>
+                <a href="#" class="chest" onclick="openChest('text-analysis')">
+                    <div class="chest-icon">
+                        <img src="https://i.postimg.cc/FztJjk0q/sunducok.png" alt="Сундучок с упражнениями">
+                    </div>
+                    <div class="chest-title">АНАЛИЗ ТЕКСТА</div>
+                </a>
+                <a href="#" class="chest" onclick="openChest('essay')">
+                    <div class="chest-icon">
+                        <img src="https://i.postimg.cc/FztJjk0q/sunducok.png" alt="Сундучок с упражнениями">
+                    </div>
+                    <div class="chest-title">СОЧИНЕНИЕ</div>
+                </a>
+            </div>
+            
+            <!-- Отзывы -->
+            <div class="reviews-container" id="reviews-container">
+                <div class="review">
+                    <p>«Наталья Николаевна помогла мне поднять балл с 60 до 84 за 5 месяцев! Особенно ценно — не просто объяснения, а схемы, запоминалки и предупреждение коварных ловушек»</p>
+                    <div class="review-author">— Мария, ЕГЭ 24</div>
+                </div>
+                <div class="review">
+                    <p>«Спасибо Наталье Николаевне! Дочь, которая ненавидела русский, сдала ОГЭ на «отлично»»</p>
+                    <div class="review-author">— Анна, мама уч. ОГЭ</div>
+                </div>
+                <div class="review">
+                    <p>«Невероятно! Мой лентяюшка с удовольствием занимался летом!»</p>
+                    <div class="review-author">— И.В. Петрова, мама семиклассника</div>
+                </div>
+                
+                <button class="write-review-btn" id="write-review-btn">
+                    <span>✍️</span> Написать отзыв
+                </button>
+            </div>
+            
+            <!-- Форма заявки -->
+            <div class="form-container" id="form-container">
+                <form id="application-form">
+                    <div class="form-group">
+                        <label for="name">Имя:</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение:</label>
+                        <textarea id="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Разделитель -->
+    <div class="section-divider">
+        <div class="divider-line"></div>
+        <div class="divider-line"></div>
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- Контакты -->
+    <section class="contacts-section" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts">
+                <div class="contact-item telegram">
+                    <span>📱</span>
+                    <a href="https://t.me/lianta8592" class="contact-link" target="_blank">Telegram: @lianta8592</a>
+                </div>
+                <div class="contact-item whatsapp">
+                    <span>📞</span>
+                    <a href="https://wa.me/79835049710" class="contact-link" target="_blank">WhatsApp: +7 983 504 97 10</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <p>© 2023 Гафарова Наталья Николаевна. Репетитор по русскому языку.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Получаем элементы DOM
+        const chestsBtn = document.getElementById('chests-btn');
+        const reviewsBtn = document.getElementById('reviews-btn');
+        const applicationBtn = document.getElementById('application-btn');
+        const chestsContainer = document.getElementById('chests-container');
+        const reviewsContainer = document.getElementById('reviews-container');
+        const formContainer = document.getElementById('form-container');
+        const writeReviewBtn = document.getElementById('write-review-btn');
+        const applicationForm = document.getElementById('application-form');
+        
+        // Функция скрытия всех контейнеров
+        function hideAllContainers() {
+            chestsContainer.style.display = 'none';
+            reviewsContainer.style.display = 'none';
+            formContainer.style.display = 'none';
+        }
+        
+        // Обработчики для кнопок
+        chestsBtn.addEventListener('click', function() {
+            hideAllContainers();
+            chestsContainer.style.display = 'flex';
+        });
+        
+        reviewsBtn.addEventListener('click', function() {
+            hideAllContainers();
+            reviewsContainer.style.display = 'flex';
+        });
+        
+        applicationBtn.addEventListener('click', function() {
+            hideAllContainers();
+            formContainer.style.display = 'block';
+        });
+        
+        // Кнопка "Написать отзыв"
+        writeReviewBtn.addEventListener('click', function() {
+            alert('Спасибо за желание оставить отзыв! Пожалуйста, напишите его в Telegram или WhatsApp.');
+        });
+        
+        // Функция для открытия сундучка
+        function openChest(type) {
+            alert(`Открываем сундучок с упражнениями по теме: ${type.toUpperCase()}`);
+            // Здесь можно добавить перенаправление на страницу с упражнениями
+            // window.location.href = `/exercises/${type}`;
+        }
+        
+        // Обработка формы заявки
+        applicationForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо за вашу заявку! Я свяжусь с вами в ближайшее время.');
+            applicationForm.reset();
+        });
+        
+        // Плавная прокрутка для навигации
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Убираем активный класс со всех ссылок
+                document.querySelectorAll('.nav-link').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                const targetId = this.getAttribute('href');
+                
+                // Особые случаи для упражнений и отзывов
+                if (targetId === '#exercises') {
+                    hideAllContainers();
+                    chestsContainer.style.display = 'flex';
+                } else if (targetId === '#reviews-section') {
+                    hideAllContainers();
+                    reviewsContainer.style.display = 'flex';
+                }
+                
+                // Добавляем активный класс к текущей ссылке
+                this.classList.add('active');
+                
+                // Плавная прокрутка к нужному разделу
+                if (targetId === '#reviews-section') {
+                    // Для отзывов прокручиваем к интерактивной секции и открываем отзывы
+                    const interactiveSection = document.querySelector('.interactive-section');
+                    window.scrollTo({
+                        top: interactiveSection.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                } else {
+                    // Для остальных разделов стандартная прокрутка
+                    const targetSection = document.querySelector(targetId);
+                    if (targetSection) {
+                        window.scrollTo({
+                            top: targetSection.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+        
+        // Подсветка активного раздела при прокрутке
+        window.addEventListener('scroll', function() {
+            let current = '';
+            const sections = document.querySelectorAll('section, .highlight');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            // Особый случай для отзывов
+            const reviewsContainerVisible = reviewsContainer.style.display === 'flex';
+            if (reviewsContainerVisible && current === 'exercises') {
+                current = 'reviews-section';
+            }
+            
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Убираем активный класс со всех ссылок при загрузке страницы
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
